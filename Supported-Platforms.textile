@@ -12,6 +12,7 @@ Remarks:
 * amd64/x86_64 | are Intel, AMD, etc. processors in 64bit mode.
 * Windows/64bit is not supported, but you they work with a 32bit JVM. Read [[Why There Is No 64bit Support For Windows]].
 * All Apple computers with Intel processor already support SSE3.
+* Apparently, jblas only runs under Mac OS X 10.6.x right now, because of some incompatibilities in the dynamic loader. Follow "this thread on jblas-users":http://groups.google.com/group/jblas-users/browse_thread/thread/1ea00551831bf23b for updates.
 
 jblas has been reported to run with "Sun's JVM":http://java.sun.com/, "OpenJDK":http://openjdk.java.net/, and even "gcj":http://gcc.gnu.org/java/ (although the performance is really bad for the latter as dynamically loaded Java code is interpreted.)
 
