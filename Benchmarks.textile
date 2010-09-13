@@ -1,0 +1,4 @@
+Here are some links to benchmarks (by myself, and others)
+
+* "Benchmarks for basic operations":http://blog.mikiobraun.de/2009/04/some-benchmark-numbers-for-jblas.html
+* "Results by Peter Abeles's java-matrix-benchmark code":http://code.google.com/p/java-matrix-benchmark/wiki/RuntimeQ9400_2010_02
