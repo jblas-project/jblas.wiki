@@ -9,4 +9,5 @@ Here are some pointers do get you started (see also the list on the right hand s
 * [[Very Brief Introduction]]: A small example showing how to construct a matrix, and perform some computations.
 * [[LAPACK Coverage]], [[Supported Platforms]]: Some information on what jblas covers and where you can run it.
 * [[Java Native Code Background]]: For those wanting to know about limitations of JNI relevant for jblas.
+* [[Benchmarks]]: Some links to benchmarks.
 * [[Future Plans]]: A list of features I'd like to implement eventually.
