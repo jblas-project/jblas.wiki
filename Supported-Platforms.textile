@@ -1,0 +1,13 @@
+Currently, jblas supports the following platforms:
+
+|_. Architecture |_. SSE version |_. Linux |_. Mac OS X |_. Windows |
+| i386 | SSE2 | Yes | Yes | Yes |
+|        | SSE3 | Yes | Yes | Yes |
+| amd64/x86_64 | SSE2 | Yes | Yes | No* |
+|       | SSE3 | Yes | Yes | No* |
+
+Remarks:
+
+* i386 are Intel, AMD, etc. processors in 32bit mode
+* amd64/x86_64 | are Intel, AMD, etc. processors in 64bit mode
+* Windows/64bit is not supported, but you can they work with a 32bit JVM. Read [[Why There Is No 64bit Support For Windows]]
