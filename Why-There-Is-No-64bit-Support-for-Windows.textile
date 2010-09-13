@@ -1,1 +1,14 @@
 The short story is that ATLAS does not support building for 64bit under Windows, and given how complex the build process is, there is no easy way to fix this.
+
+The long story is that there is no native 64bit version of cygwin which I use to compile ATLAS. Using gcc actually makes a lot of sense since ATLAS is quite optimized for gcc. There exists "mingw-w64":http://mingw-w64.sourceforge.net/ which basically is the gcc compiler suite for windows aimed at 64bit code, but I haven't managed to compile ATLAS with it. Also, there is no official 64bit support for ATLAS on Windows.
+
+Here are a few of the things I have tried:
+
+* Using the built in gcc does not work because it has no support for 64bit code.
+* Using the newer gcc (version 4.something) does not work because it can only produce binaries depending on cygwin, which apparently clashes with the Java address space and crashes the JVM as soon as it is loaded.
+* Configuring ATLAS with all compilers set to mingw-w64 compilers (gcc, gfortran, and ar in the generated Make.inc). Configure runs through ok, but compilation halts very early, with an odd error I couldn't track down. Compilation is also painfully slow.
+* I tried configuring and compiling ATLAS on a 64bit Linux machine and then only rebuilding the libs on Windows with 64bit and mingw-w64. This entailed going in calling all clean targets, plus fixing some Makefiles which didn't have correct clean targets. This actually ran through ok, but I got lots of unresolved symbols in the end (besides having to hand-edit half a dozen of Makefiles or so).
+
+After that I basically gave up. If you manage to compile ATLAS to 64bit on Windows, please contact me!
+
+So for now, you'll have to install a 32bit version of Java which runs ok with jblas, even on a 64bit Windows machine.
