@@ -1,34 +1,12 @@
 h1. jblas - Linear Algebra for Java
 
-jblas is a linear algebra library for Java which uses BLAS and LAPACK libraries for maximum performance. BLAS and LAPACK are very large libraries dating back several decades with the original version being written in FORTRAN. BLAS (Basic Linear Algebra Subroutines) covers basic operations like vector addition, vector copying, and also matrix-vector and matrix-matrix multiplication.
+"jblas":http://jblas.org is a linear algebra library for Java which uses BLAS and LAPACK libraries for maximum performance. BLAS and LAPACK are very large libraries dating back several decades with the original version being written in FORTRAN. BLAS (Basic Linear Algebra Subroutines) covers basic operations like vector addition, vector copying, and also matrix-vector and matrix-matrix multiplication.
 
 LAPACK covers more high-level matrix routines, as for example, solving linear equations, or computing eigenvalues. LAPACK typically uses BLAS for all the low-level computations. High performance libraries for these libraries exist, often consisting of hand-tuned assembler code for the innermost loops. One very popular open source variant is "ATLAS":http://math-atlas.sourceforge.net/, which automatically tunes the innermost loops for maximum throughput.
 
-h2. Very brief introduction
+Here are some pointers do get you started (see also the list on the right hand side)
 
-Documentation of jblas is a bit sparse at it is. A good starting point are the "Javadoc pages":http://jblas.org/javadoc/index.html and main classes like "DoubleMatrix":http://jblas.org/javadoc/index.html?org/jblas/DoubleMatrix.html.
-
-A minimal example which constructs a matrix and a vector and multiplies them looks like this:
-
-<pre><code>import org.jblas.DoubleMatrix;
-
-public class Example {
-  public static void main(String[] args) {
-    DoubleMatrix A = new DoubleMatrix(new double[][]{
-                    {1.0, 2.0, 3.0},
-                    {4.0, 5.0, 6.0},
-                    {7.0, 8.0, 9.0}
-                });
-    DoubleMatrix x = new DoubleMatrix(3, 1.0, 2.0, 3.0);
-    DoubleMatrix y;
-
-    y = mmul(A, x);
-  }
-}
-</pre></code>
-
-Operators are mapped to short names, "+" becomes "add", "-" becomes "sub", and so on. jblas only support two-dimensional matrices, and also considers vectors as two-dimensional matrices (having only one row or column).
-
-For more information, have a look at "DoubleMatrix":http://jblas.org/javadoc/index.html?org/jblas/DoubleMatrix.html
-
-You can also find some more information on why you need native code and why it is harder than it has to be on the page [[Java Native Code Background]].
+* [[Very Brief Introduction]]: A small example showing how to construct a matrix, and perform some computations.
+* [[LAPACK Coverage]], [[Supported Platforms]]: Some information on what jblas covers and where you can run it.
+* [[Java Native Code Background]]: For those wanting to know about limitations of JNI relevant for jblas.
+* [[Future Plans]]: A list of features I'd like to implement eventually.
