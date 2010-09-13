@@ -11,3 +11,7 @@ Remarks:
 * i386 are Intel, AMD, etc. processors in 32bit mode
 * amd64/x86_64 | are Intel, AMD, etc. processors in 64bit mode
 * Windows/64bit is not supported, but you can they work with a 32bit JVM. Read [[Why There Is No 64bit Support For Windows]]
+
+jblas has been reported to run with "Sun's JVM":http://java.sun.com/, "OpenJDK":http://openjdk.java.net/, and even "gcj":http://gcc.gnu.org/java/ (although the performance is really bad for the latter as dynamically loaded Java code is interpreted.)
+
+There are reports that jblas crash under Windows 2000 and a pretty old Celeron processor, but currently, I have no idea why :(
