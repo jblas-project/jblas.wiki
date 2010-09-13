@@ -1,0 +1,1 @@
+The short story is that ATLAS does not support building for 64bit under Windows, and given how complex the build process is, there is no easy way to fix this.
