@@ -19,3 +19,8 @@ Currently, the following methods are covered (only the "normal" matrix storage):
 ** general and symmetric matrices.
 * singular value problems
 ** missing
+
+In addition, jblas also covers some routines from the "computational routines" level:
+
+* matrix decomposition ("Decompose":http://jblas.org/javadoc/org/jblas/Decompose.html class)
+** LU and Cholesky decomposition.
