@@ -20,6 +20,6 @@ As said above, you can only get really good performance with native code. On the
 The reason for this are:
 
 # _You cannot control native memory from Java really well._ You might have heard about native buffers, but what they haven't told you is that Java doesn't properly garbage native buffers. The problem is that Java doesn't take the size of the native buffers into account, meaning that it will at some point free a native buffer, but if you have really many of those, then it probably won't be before you run out of memory. This means that all data has to be stored in Java objects.
-# _When passing Java objects to native code, arrays are copied._ This means that already the copying amounts to one run through the data, making it particularily ineffective when you do something simple as adding all elements.
+# _When passing Java objects to native code, arrays are copied._ This means that already the copying amounts to one run through the data, making it particularily ineffective when you do something simple as adding all elements. See also "this post for some background":http://blog.mikiobraun.de/2008/10/matrices-jni-directbuffers-and-number.html.
 
 The bottom line is that it pays of really well to call native code for anything which takes more time than to copy the data, which luckily holds for matrix-matrix multiplication, eigenvalue decompositions, solving linear equations, etc. 
