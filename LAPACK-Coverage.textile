@@ -1,0 +1,21 @@
+Lapack is a pretty large library with hundreds of functions, but it basically covers the following four areas:
+
+* linear equations
+* linear least squares problems
+* eigenvalue problems
+* singular value problems
+
+The large number of functions stems from the fact that these functions are implemented for up to four different data types (single, and double precision, real and complex numbers), and a number of different storage schemes ("normal" matrix, banded, tridiagonal, symmetric, etc.)
+
+At the moment, jblas covers only a fraction of the possible methods, but I'm happy to add more functions if you need them. Just post a request on the "jblas-users mailing list":http://groups.google.com/group/jblas-users
+
+Currently, the following methods are covered (only the "normal" matrix storage):
+
+* linear equations ("Solve":http://jblas.org/javadoc/org/jblas/Solve.html class)
+** general, symmetric and positive definite matrices.
+* linear least squares problems:
+** missing
+* eigenvalue problems ("Eigen":http://jblas.org/javadoc/org/jblas/Eigen.html class)
+** general and symmetric matrices.
+* singular value problems
+** missing
