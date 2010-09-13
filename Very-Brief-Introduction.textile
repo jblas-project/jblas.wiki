@@ -1,0 +1,26 @@
+Documentation of jblas is a bit sparse at it is. A good starting point are the "Javadoc pages":http://jblas.org/javadoc/index.html and main classes like "DoubleMatrix":http://jblas.org/javadoc/index.html?org/jblas/DoubleMatrix.html.
+
+A minimal example which constructs a matrix and a vector and multiplies them looks like this:
+
+<pre><code>import org.jblas.DoubleMatrix;
+
+public class Example {
+  public static void main(String[] args) {
+    DoubleMatrix A = new DoubleMatrix(new double[][]{
+                    {1.0, 2.0, 3.0},
+                    {4.0, 5.0, 6.0},
+                    {7.0, 8.0, 9.0}
+                });
+    DoubleMatrix x = new DoubleMatrix(3, 1.0, 2.0, 3.0);
+    DoubleMatrix y;
+
+    y = mmul(A, x);
+  }
+}
+</pre></code>
+
+Operators are mapped to short names, "+" becomes "add", "-" becomes "sub", and so on. jblas only support two-dimensional matrices, and also considers vectors as two-dimensional matrices (having only one row or column).
+
+For more information, have a look at "DoubleMatrix":http://jblas.org/javadoc/index.html?org/jblas/DoubleMatrix.html
+
+You can also find some more information on why you need native code and why it is harder than it has to be on the page [[Java Native Code Background]].
