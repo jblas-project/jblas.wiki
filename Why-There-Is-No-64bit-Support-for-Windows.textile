@@ -1,6 +1,6 @@
 The short story is that ATLAS does not support building for 64bit under Windows, and given how complex the build process is, there is no easy way to fix this.
 
-The long story is that there is no native 64bit version of cygwin which I use to compile ATLAS. Using gcc actually makes a lot of sense since ATLAS is quite optimized for gcc. There exists "mingw-w64":http://mingw-w64.sourceforge.net/ which basically is the gcc compiler suite for windows aimed at 64bit code, but I haven't managed to compile ATLAS with it. Also, there is no official 64bit support for ATLAS on Windows.
+The long story is that there is no native 64bit version of cygwin which I use to compile ATLAS. Using gcc actually makes a lot of sense since ATLAS is quite optimized for gcc. There exists "mingw-w64":http://mingw-w64.sourceforge.net/, lately also available as a package under cygwin, which basically is the gcc compiler suite for windows aimed at 64bit code, but this compiler provides only the MINGW environment, which is a reduced subset of the UNIX-like environment provided by cygwin. Unfortunately, the build process of ATLAS requires a full UNIX-like environment, so you cannot use the 64bit compiler to compile ATLAS. I've tried some mixed strategies, but haven't managed to compile ATLAS, as have all others I know of. Also, there is no official 64bit support for ATLAS on Windows.
 
 Here are a few of the things I have tried:
 
@@ -11,4 +11,4 @@ Here are a few of the things I have tried:
 
 After that I basically gave up. If you manage to compile ATLAS to 64bit on Windows, please contact me!
 
-So for now, you'll have to install a 32bit version of Java which runs ok with jblas, even on a 64bit Windows machine.
+What I managed to do, though is to compile lapack-lite with the 64bit compiler. This results in a full implementation of all subroutines, but it isn't much more performant than pure Java. You still get a 50% boost for some operations like matrix-matrix-multiplication. Given that you can still use the same code (and jar file!), this is better than nothing. Starting with version 1.2.0, lapack-lite is bundled with the 64bit version of Windows.
