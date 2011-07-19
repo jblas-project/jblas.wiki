@@ -11,6 +11,7 @@ Here are some pointers do get you started (see also the list on the right hand s
 * [[Java Native Code Background]]: For those wanting to know about limitations of JNI relevant for jblas.
 * [[Benchmarks]]: Some links to benchmarks.
 * [[Future Plans]]: A list of features I'd like to implement eventually.
+* [[Multithreaded ATLAS]]: Some notes on using multithreaded ATLAS.
 
 Some tips:
 
