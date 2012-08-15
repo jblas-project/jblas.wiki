@@ -7,7 +7,7 @@ For 64 bit libraries, you need the libgfortran shared library. This is the basic
 
 Normally, you get this library by installing the gfortran compiler.
 
-WIndows
+Windows
 --------------
 
 For Windows, you need to have the MINGW runtime libraries in your path. If you have cygwin, you probably already have those installed by default, but if you deploy on a new system, you need to install those by hand.
