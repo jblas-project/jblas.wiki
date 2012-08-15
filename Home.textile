@@ -13,6 +13,7 @@ Here are some pointers do get you started (see also the list on the right hand s
 * [[Future Plans]]: A list of features I'd like to implement eventually.
 * [[Multithreaded ATLAS]]: Some notes on using multithreaded ATLAS.
 
-Some tips:
+If you run into odd error messages or bugs, first check these pages:
 
+* [[Known Bugs and Odd Error Messages]]
 * [[Missing libraries]]: On some platforms, you need additional libraries.
