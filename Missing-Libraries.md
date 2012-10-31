@@ -7,6 +7,8 @@ For 64 bit libraries, you need the libgfortran shared library. This is the basic
 
 Normally, you get this library by installing the gfortran compiler.
 
+On debian and ubuntu systems, type "sudo apt-get install libgfortran3".
+
 Windows
 --------------
 
